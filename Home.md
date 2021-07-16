@@ -1,1 +1,3 @@
-Welcome to the NewUnrealPractice wiki!
+기술적 한계로 인하여 일시정지
+
+다른 언리얼 엔진 책을 완독한 후 다시 도전 예정
